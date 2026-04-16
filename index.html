@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Taiwan | 魅惑の台湾へ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5));
+        }
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .nav-scrolled {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            color: #1a1a1a !important;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 text-white px-6 py-4 flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-widest serif">TAIWAN</div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+            <a href="#about" class="hover:opacity-60 transition">About</a>
+            <a href="#spots" class="hover:opacity-60 transition">Spots</a>
+            <a href="#experience" class="hover:opacity-60 transition">Experience</a>
+            <a href="#contact" class="hover:opacity-60 transition">Contact</a>
+        </div>
+        <div class="md:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m4 6h16" />
+            </svg>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1542338106-2b223f990978?q=80&w=2070&auto=format&fit=crop" alt="Taipei 101" class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="text-5xl md:text-8xl font-bold mb-4 serif italic">Timeless Taiwan</h1>
+            <p class="text-lg md:text-xl tracking-widest font-light">五感で感じる、もっとも近い異国へ</p>
+            <a href="#about" class="mt-10 inline-block px-8 py-3 border border-white hover:bg-white hover:text-stone-900 transition-all duration-300 tracking-widest text-sm uppercase">Explore More</a>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- Intro Section -->
+    <section id="about" class="py-24 px-6 md:px-24 bg-white">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <span class="text-amber-600 text-sm font-bold tracking-[0.2em] uppercase mb-4 block">Introduction</span>
+            <h2 class="text-3xl md:text-4xl font-light mb-8 leading-relaxed">懐かしさと新しさが、<br>心地よく交差する島。</h2>
+            <p class="text-stone-600 leading-loose">
+                活気あふれる夜市の熱狂、歴史を刻む古い街並みの静寂、そして洗練された都会の輝き。台湾には、訪れるたびに新しい発見と、どこか懐かしい安心感があります。美味しい食事、温かい人々、そして美しい景色。あなたの知らない台湾が、ここにあります。
+            </p>
+        </div>
+    </section>
+
+    <!-- Featured Spots -->
+    <section id="spots" class="py-20 px-6 bg-stone-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Spot 1 -->
+                <div class="group cursor-pointer fade-in">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?q=80&w=2076&auto=format&fit=crop" alt="Night Market" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                        <div class="absolute bottom-8 left-8 text-white">
+                            <p class="text-xs tracking-widest uppercase mb-2">Vibrant Night</p>
+                            <h3 class="text-2xl font-bold serif">夜市の鼓動</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Spot 2 -->
+                <div class="group cursor-pointer fade-in" style="transition-delay: 0.2s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1552912110-85970f807850?q=80&w=1974&auto=format&fit=crop" alt="Jiufen" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                        <div class="absolute bottom-8 left-8 text-white">
+                            <p class="text-xs tracking-widest uppercase mb-2">Nostalgic Streets</p>
+                            <h3 class="text-2xl font-bold serif">九份の灯火</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Spot 3 -->
+                <div class="group cursor-pointer fade-in" style="transition-delay: 0.4s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1563200020-00810aa7ec63?q=80&w=2070&auto=format&fit=crop" alt="Tainan" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all"></div>
+                        <div class="absolute bottom-8 left-8 text-white">
+                            <p class="text-xs tracking-widest uppercase mb-2">Heritage City</p>
+                            <h3 class="text-2xl font-bold serif">古都・台南</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Parallax Section -->
+    <section id="experience" class="relative py-40 parallax" style="background-image: url('https://images.unsplash.com/photo-1470004914212-05527e49370b?q=80&w=2044&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-stone-900/40"></div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h2 class="text-4xl md:text-6xl font-light mb-6 serif italic">Tea, Taste, and Soul.</h2>
+            <p class="max-w-2xl mx-auto text-lg font-light leading-relaxed">
+                茶藝館で流れる穏やかな時間、屋台から漂う食欲をそそる香り。<br class="hidden md:block">台湾の「心」に触れる体験を。
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 fade-in">
+                <div>
+                    <span class="text-amber-600 text-sm font-bold tracking-[0.2em] uppercase mb-4 block">Visual Diary</span>
+                    <h2 class="text-4xl font-light serif">Moments of Taiwan</h2>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <p class="text-stone-500 max-w-xs text-sm italic">切り取られた一瞬が物語る、台湾の美しさ。</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="fade-in"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop" alt="Xiao Long Bao" class="w-full h-64 object-cover hover:brightness-110 transition rounded-sm"></div>
+                <div class="fade-in" style="transition-delay: 0.1s;"><img src="https://images.unsplash.com/photo-1620164803563-71cc74a8a65c?q=80&w=1974&auto=format&fit=crop" alt="Temple" class="w-full h-64 object-cover hover:brightness-110 transition rounded-sm"></div>
+                <div class="fade-in" style="transition-delay: 0.2s;"><img src="https://images.unsplash.com/photo-1571214081033-68f7421f1da8?q=80&w=1974&auto=format&fit=crop" alt="Bubble Tea" class="w-full h-64 object-cover hover:brightness-110 transition rounded-sm"></div>
+                <div class="fade-in" style="transition-delay: 0.3s;"><img src="https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=2070&auto=format&fit=crop" alt="Scenery" class="w-full h-64 object-cover hover:brightness-110 transition rounded-sm"></div>
+                <div class="md:col-span-2 fade-in"><img src="https://images.unsplash.com/photo-1493780474015-ba834ff0ce2f?q=80&w=2026&auto=format&fit=crop" alt="Night View" class="w-full h-80 object-cover hover:brightness-110 transition rounded-sm"></div>
+                <div class="md:col-span-2 fade-in" style="transition-delay: 0.1s;"><img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?q=80&w=1974&auto=format&fit=crop" alt="Coffee Shop" class="w-full h-80 object-cover hover:brightness-110 transition rounded-sm"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-stone-900 text-stone-400 py-20 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="md:col-span-2">
+                <h2 class="text-3xl text-white serif italic mb-6">Discover Taiwan</h2>
+                <p class="max-w-md text-sm leading-relaxed mb-8">
+                    このサイトは台湾の魅力を伝えるためのコンセプトサイトです。次の休暇、あなたもこの美しい島を訪れてみませんか？
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-white transition"><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                    <a href="#" class="hover:text-white transition"><svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 tracking-widest uppercase text-xs">Menu</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-white">Travel Guide</a></li>
+                    <li><a href="#" class="hover:text-white">Local Foods</a></li>
+                    <li><a href="#" class="hover:text-white">Cultural Tips</a></li>
+                    <li><a href="#" class="hover:text-white">Access Info</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 tracking-widest uppercase text-xs">Newsletter</h4>
+                <p class="text-xs mb-4 leading-relaxed">最新の旅行情報やおすすめスポットを配信します。</p>
+                <form class="flex border-b border-stone-700 py-2">
+                    <input type="email" placeholder="Email address" class="bg-transparent border-none outline-none text-sm w-full focus:ring-0">
+                    <button type="button" class="text-white uppercase text-xs tracking-widest">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-stone-800 flex flex-col md:flex-row justify-between items-center text-xs">
+            <p>&copy; 2024 Discover Taiwan Project. All rights reserved.</p>
+            <div class="mt-4 md:mt-0 flex space-x-6">
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+                <a href="#" class="hover:text-white">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
